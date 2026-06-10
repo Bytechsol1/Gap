@@ -1,0 +1,6 @@
+{
+  "name": "Apparel Store",
+  "description": "An e-commerce landing page inspired by the provided content",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
